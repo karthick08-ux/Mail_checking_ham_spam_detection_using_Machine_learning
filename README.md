@@ -1,0 +1,2 @@
+This project is a spam email detection system. It uses a Logistic Regression model to classify emails as either "spam" or "ham". The process involves loading and exploring the data, preprocessing the text data using TF-IDF vectorization, splitting the data into training and testing sets, training the Logistic Regression model, evaluating its accuracy, and finally building a simple system to predict whether a new email is spam or ham.
+
